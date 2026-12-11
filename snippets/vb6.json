@@ -1,0 +1,177 @@
+{
+  "Option Explicit": {
+    "prefix": "oe",
+    "body": [
+      "Option Explicit"
+    ],
+    "description": "Require explicit variable declarations"
+  },
+  "Subroutine": {
+    "prefix": "sub",
+    "body": [
+      "Public Sub ${1:ProcName}(${2:args})",
+      "    $0",
+      "End Sub"
+    ],
+    "description": "Public Sub declaration"
+  },
+  "Function": {
+    "prefix": "func",
+    "body": [
+      "Public Function ${1:FuncName}(${2:args}) As ${3:Variant}",
+      "    $0",
+      "End Function"
+    ],
+    "description": "Public Function declaration"
+  },
+  "Property Get": {
+    "prefix": "propget",
+    "body": [
+      "Public Property Get ${1:PropName}() As ${2:Variant}",
+      "    $0",
+      "End Property"
+    ],
+    "description": "Property Get declaration"
+  },
+  "Property Let": {
+    "prefix": "proplet",
+    "body": [
+      "Public Property Let ${1:PropName}(ByVal ${2:vNewValue} As ${3:Variant})",
+      "    $0",
+      "End Property"
+    ],
+    "description": "Property Let declaration"
+  },
+  "Property Set": {
+    "prefix": "propset",
+    "body": [
+      "Public Property Set ${1:PropName}(ByVal ${2:oNewValue} As ${3:Object})",
+      "    $0",
+      "End Property"
+    ],
+    "description": "Property Set declaration"
+  },
+  "If Block": {
+    "prefix": "if",
+    "body": [
+      "If ${1:condition} Then",
+      "    $0",
+      "End If"
+    ],
+    "description": "If...Then...End If block"
+  },
+  "If Else Block": {
+    "prefix": "ife",
+    "body": [
+      "If ${1:condition} Then",
+      "    $2",
+      "Else",
+      "    $0",
+      "End If"
+    ],
+    "description": "If...Then...Else...End If block"
+  },
+  "For Loop": {
+    "prefix": "for",
+    "body": [
+      "For ${1:i} = ${2:1} To ${3:10}",
+      "    $0",
+      "Next ${1:i}"
+    ],
+    "description": "For...Next loop"
+  },
+  "For Each Loop": {
+    "prefix": "foreach",
+    "body": [
+      "For Each ${1:item} In ${2:collection}",
+      "    $0",
+      "Next ${1:item}"
+    ],
+    "description": "For Each...In...Next loop"
+  },
+  "While Wend Loop": {
+    "prefix": "while",
+    "body": [
+      "While ${1:condition}",
+      "    $0",
+      "Wend"
+    ],
+    "description": "While...Wend loop"
+  },
+  "Do While Loop": {
+    "prefix": "do",
+    "body": [
+      "Do While ${1:condition}",
+      "    $0",
+      "Loop"
+    ],
+    "description": "Do While...Loop block"
+  },
+  "Select Case": {
+    "prefix": "select",
+    "body": [
+      "Select Case ${1:expression}",
+      "    Case ${2:value}",
+      "        $0",
+      "    Case Else",
+      "        ",
+      "End Select"
+    ],
+    "description": "Select Case block"
+  },
+  "With Block": {
+    "prefix": "with",
+    "body": [
+      "With ${1:object}",
+      "    $0",
+      "End With"
+    ],
+    "description": "With...End With block"
+  },
+  "Type Definition": {
+    "prefix": "type",
+    "body": [
+      "Public Type ${1:TypeName}",
+      "    ${2:FieldName} As ${3:String}",
+      "End Type"
+    ],
+    "description": "User-defined Type block"
+  },
+  "Enum Definition": {
+    "prefix": "enum",
+    "body": [
+      "Public Enum ${1:EnumName}",
+      "    ${2:MemberName} = ${3:0}",
+      "End Enum"
+    ],
+    "description": "Enum block"
+  },
+  "On Error Resume Next": {
+    "prefix": "oer",
+    "body": [
+      "On Error Resume Next"
+    ],
+    "description": "On Error Resume Next statement"
+  },
+  "On Error GoTo": {
+    "prefix": "oeg",
+    "body": [
+      "On Error GoTo ${1:ErrHandler}"
+    ],
+    "description": "On Error GoTo error handler"
+  },
+  "MsgBox": {
+    "prefix": "msg",
+    "body": [
+      "MsgBox \"${1:Message}\", ${2:vbInformation}, \"${3:Title}\""
+    ],
+    "description": "MsgBox call"
+  },
+  "Debug Print": {
+    "prefix": "dp",
+    "body": [
+      "Debug.Print ${1:expression}"
+    ],
+    "description": "Debug.Print statement"
+  }
+}

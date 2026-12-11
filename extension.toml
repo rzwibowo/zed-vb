@@ -1,0 +1,16 @@
+id = "visual-basic"
+name = "Visual Basic"
+version = "0.1.0"
+schema_version = 1
+authors = ["rzwibowo <rizkiadigunow@gmail.com>"]
+description = "Visual Basic .NET and Visual Basic 6 language support for Zed"
+repository = "https://github.com/rzwibowo/zed-vb"
+snippets = ["./snippets/vb.net.json", "./snippets/vb6.json"]
+
+[grammars.vbnet]
+repository = "https://github.com/alfpricot/tree-sitter-vbnet"
+rev = "65244c298ac53f804eb97045e500ad9d25dde036"
+
+[grammars.vb6]
+repository = "https://github.com/Comet0322/tree-sitter-vb6"
+rev = "7111724a8fce9bb7cf7308c8d7ba663963ee80de"
